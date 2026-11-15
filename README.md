@@ -1,0 +1,53 @@
+<div align="center">
+
+# Shadi Sadi
+
+**Senior backend and full-stack engineer · Amman, Jordan**
+
+I build .NET systems that carry national-scale traffic, and native Rust software that makes Windows feel fast.
+
+[LinkedIn](https://www.linkedin.com/in/shadijehadalsaadi) · [rafd.tech](https://rafd.tech) · [glint.rafd.tech](https://glint.rafd.tech)
+
+</div>
+
+## Now
+
+- **Senior Backend Engineer at [MyThings](https://mythings.app)**, a delivery and e-commerce app in 7+ cities across Jordan: order pipelines, payments, and database and API performance.
+- **Founder of [Rafd Technology & Solutions](https://rafd.tech).** I designed and built **TheraFlow** (physiotherapy) and **Ishraq** (aesthetic medicine), multi-tenant clinic platforms running in live clinics in Jordan and the UAE: .NET 10, React 19, row-level tenant isolation, an offline-first sync engine, ZATCA e-invoicing and a FHIR gateway.
+- **Maintainer of [Glint](https://github.com/shadijhade/glint)**, below.
+
+Before that, four years at ITG on **Noor** and **Ajyal**, the national school platforms of Saudi Arabia and Jordan (25M+ users): front-end modernization of 400+ pages, the platform's first ELK observability pipeline, government service-bus APIs, and a legacy API taken from 3+ GB of memory to about 40 MB.
+
+## Glint
+
+<a href="https://github.com/shadijhade/glint"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/demo.gif" alt="Glint: a folder with a preview, one search for names and contents, Quick Look, folder sizes, the disk usage map, two panes and the command palette" width="100%"></a>
+
+**[Glint](https://github.com/shadijhade/glint) is the file explorer for Windows that doesn't make you wait.** Pure Rust on GPUI, with a small service that reads each drive's NTFS Master File Table and follows the change journal, and an MCP server so AI agents can use it too. Free and open source, in the [Microsoft Store](https://apps.microsoft.com/detail/9NQLRJ3HF1C9), winget and Scoop.
+
+[![Latest release](https://img.shields.io/github/v/release/shadijhade/glint?label=release&color=ffb900)](https://github.com/shadijhade/glint/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/shadijhade/glint/total?color=e3008c)](https://github.com/shadijhade/glint/releases)
+[![Stars](https://img.shields.io/github/stars/shadijhade/glint?color=0078d4)](https://github.com/shadijhade/glint/stargazers)
+
+| Measured on my PC | |
+| :--- | ---: |
+| Find a file by name on three drives, among 3 million | **7.7 ms** |
+| Open `System32`, 5,097 items | **12 ms** |
+| The size of every folder in `C:\Windows` (56 GB) | **0.4 ms** |
+| Map what fills a 464 GB drive | **53 ms** |
+| List a zip of 50,000 files, nothing extracted | **57 ms** |
+
+## More
+
+| | |
+| :--- | :--- |
+| **[Rafd Prayer Times](https://islam.rafd.tech)** | Prayer times and Qibla as an offline PWA: 20 calculation authorities, checked against official timetables in 23+ cities at every release, calendar subscriptions, and no third-party requests. |
+| **[ShaiMauiExcelToSql](https://github.com/shadijhade/ShaiMauiExcelToSql)** | A desktop tool that runs SQL Server queries and exports the results as formatted Excel workbooks. .NET MAUI Blazor Hybrid. |
+| **[gRPCtemplate](https://github.com/shadijhade/gRPCtemplate)** | All four gRPC patterns in .NET 10, with JWT auth, interceptors, deadlines and a front end to try them in. |
+| **[GraphQLTemplate](https://github.com/shadijhade/GraphQLTemplate)** | Queries, mutations and live subscriptions with HotChocolate on .NET 10 and Angular 19. |
+
+## Tools
+
+**Backend** &nbsp; C# · .NET 10 · ASP.NET Core · FastEndpoints · EF Core · SignalR<br>
+**Systems** &nbsp; Rust · GPUI · Win32 · NTFS MFT and USN journal · MCP servers<br>
+**Data** &nbsp; SQL Server · PostgreSQL · Oracle · Redis · Elasticsearch<br>
+**Front end** &nbsp; TypeScript · React · Tailwind CSS · Blazor · PWAs
