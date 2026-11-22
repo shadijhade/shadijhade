@@ -20,13 +20,24 @@ Before that, four years at ITG on **Noor** and **Ajyal**, the national school pl
 
 ## Glint
 
-<a href="https://github.com/shadijhade/glint"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/demo.gif" alt="Glint: a folder with a preview, one search for names and contents, Quick Look, folder sizes, the disk usage map, two panes and the command palette" width="100%"></a>
+<a href="https://github.com/shadijhade/glint"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/demo.gif" alt="Glint at work: into a folder of photos, from the list to tiles as the wheel turns, Quick Look on Space, and two panes from Ctrl+K" width="100%"></a>
 
 **[Glint](https://github.com/shadijhade/glint) is the file explorer for Windows that doesn't make you wait.** Pure Rust on GPUI, with a small service that reads each drive's NTFS Master File Table and follows the change journal, and an MCP server so AI agents can use it too. Free and open source, in the [Microsoft Store](https://apps.microsoft.com/detail/9NQLRJ3HF1C9), winget and Scoop.
 
 [![Latest release](https://img.shields.io/github/v/release/shadijhade/glint?label=release&color=ffb900)](https://github.com/shadijhade/glint/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/shadijhade/glint/total?color=e3008c)](https://github.com/shadijhade/glint/releases)
 [![Stars](https://img.shields.io/github/stars/shadijhade/glint?color=0078d4)](https://github.com/shadijhade/glint/stargazers)
+
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/shadijhade/glint#readme"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/photo-map.gif" alt="The Photo World Map: a pin of photos at every place they were taken, the trip drawn between them, and the years to pick from"></a></td>
+<td width="50%"><a href="https://github.com/shadijhade/glint#readme"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/color-wheel.gif" alt="The pointer drags round the Color Wheel, and the photos closest to each color come first"></a></td>
+</tr>
+<tr>
+<td align="center">Photos on a map of where they were taken</td>
+<td align="center">Photos by color, as the wheel turns</td>
+</tr>
+</table>
 
 | Measured on my PC | |
 | :--- | ---: |
