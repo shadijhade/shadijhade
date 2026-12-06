@@ -12,7 +12,7 @@ I build .NET systems that carry national-scale traffic, and native Rust software
 
 ## Now
 
-- **Senior Backend Engineer at [MyThings](https://mythings.app)**, a delivery and e-commerce app in 7+ cities across Jordan: order pipelines, payments, and database and API performance.
+- **Senior Backend Engineer at [MyThings](https://mythings.app)**, a delivery and super e-commerce app in Jordan: order pipelines, payments, and database and API performance.
 - **Founder of [Rafd Technology & Solutions](https://rafd.tech).** I designed and built **TheraFlow** (physiotherapy) and **Ishraq** (aesthetic medicine), multi-tenant clinic platforms running in live clinics in Jordan and the UAE: .NET 10, React 19, row-level tenant isolation, an offline-first sync engine, ZATCA e-invoicing and a FHIR gateway.
 - **Maintainer of [Glint](https://github.com/shadijhade/glint)**, below.
 
