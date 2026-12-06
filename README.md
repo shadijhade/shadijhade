@@ -16,7 +16,7 @@ I build .NET systems that carry national-scale traffic, and native Rust software
 - **Founder of [Rafd Technology & Solutions](https://rafd.tech).** I designed and built **TheraFlow** (physiotherapy) and **Ishraq** (aesthetic medicine), multi-tenant clinic platforms running in live clinics in Jordan and the UAE: .NET 10, React 19, row-level tenant isolation, an offline-first sync engine, ZATCA e-invoicing and a FHIR gateway.
 - **Maintainer of [Glint](https://github.com/shadijhade/glint)**, below.
 
-Before that, four years at ITG on **Noor** and **Ajyal**, the national school platforms of Saudi Arabia and Jordan (25M+ users): front-end modernization of 400+ pages, the platform's first ELK observability pipeline, government service-bus APIs, and a legacy API taken from 3+ GB of memory to about 40 MB.
+Before that, four years at **[ITG](https://www.itgsolutions.com/en/)** on **[Noor](https://noor.moe.gov.sa/Noor/EduWaveLanding/Home.aspx)** and **[Ajyal](https://ajyal.moe.gov.jo/emis/Login.aspx)**, the national school platforms of Saudi Arabia and Jordan (25M+ users): front-end modernization of 400+ pages, the platform's first ELK observability pipeline, government service-bus APIs, and a legacy API taken from 3+ GB of memory to about 40 MB.
 
 ## Glint
 
