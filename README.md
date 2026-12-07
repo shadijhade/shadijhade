@@ -22,7 +22,7 @@ Before that, four years at **[ITG](https://www.itgsolutions.com/en/)** on **[Noo
 
 <a href="https://github.com/shadijhade/glint"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/demo.gif" alt="Glint at work: into a folder of photos, from the list to tiles as the wheel turns, Quick Look on Space, and two panes from Ctrl+K" width="100%"></a>
 
-**[Glint](https://github.com/shadijhade/glint) is the file explorer for Windows that doesn't make you wait.** Pure Rust on GPUI, with a small service that reads each drive's NTFS Master File Table and follows the change journal, and an MCP server so AI agents can use it too. Free and open source, in the [Microsoft Store](https://apps.microsoft.com/detail/9NQLRJ3HF1C9), winget and Scoop.
+**[Glint](https://github.com/shadijhade/glint) is the file explorer for Windows that doesn't make you wait.** Pure Rust on GPUI, with a small service that reads each drive's NTFS Master File Table and follows the change journal. Free and open source, in the [Microsoft Store](https://apps.microsoft.com/detail/9NQLRJ3HF1C9), winget and Scoop.
 
 [![Latest release](https://img.shields.io/github/v/release/shadijhade/glint?label=release&color=ffb900)](https://github.com/shadijhade/glint/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/shadijhade/glint/total?color=e3008c)](https://github.com/shadijhade/glint/releases)
