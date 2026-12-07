@@ -30,12 +30,12 @@ Before that, four years at **[ITG](https://www.itgsolutions.com/en/)** on **[Noo
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/shadijhade/glint#readme"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/photo-map.gif" alt="The Photo World Map: a pin of photos at every place they were taken, the trip drawn between them, and the years to pick from"></a></td>
-<td width="50%"><a href="https://github.com/shadijhade/glint#readme"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/color-wheel.gif" alt="The pointer drags round the Color Wheel, and the photos closest to each color come first"></a></td>
+<td width="50%"><a href="https://github.com/shadijhade/glint#search"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/search.gif" alt="A word typed in the search box: the files with it in their names and in their comments come up as it is typed, and Enter adds the files with it inside them"></a></td>
+<td width="50%"><a href="https://github.com/shadijhade/glint#folders-and-their-sizes"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/sizes.gif" alt="C:\Windows: Folder sizes puts every folder's size in the list at once and sorts by it, then the disk usage map draws all 69 GB as blocks sized by the space they take, and the pointer rests on System32's"></a></td>
 </tr>
 <tr>
-<td align="center">Photos on a map of where they were taken</td>
-<td align="center">Photos by color, as the wheel turns</td>
+<td align="center">Names turn up as you type, Enter looks inside the files</td>
+<td align="center">The size of every folder, then a map of what fills it</td>
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/shadijhade/glint#labels-tags-and-comments"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/marks.gif" alt="A song gets a label with Alt+5, a tag with Alt+T and a comment with Alt+N, then label:final finds the two files labeled Final"></a></td>
