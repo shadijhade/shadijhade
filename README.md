@@ -31,7 +31,7 @@ Before that, four years at **[ITG](https://www.itgsolutions.com/en/)** on **[Noo
 <table>
 <tr>
 <td width="50%"><a href="https://github.com/shadijhade/glint#search"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/search.gif" alt="A word typed in the search box: the files with it in their names and in their comments come up as it is typed, and Enter adds the files with it inside them"></a></td>
-<td width="50%"><a href="https://github.com/shadijhade/glint#folders-and-their-sizes"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/sizes.gif" alt="C:\Windows: Folder sizes puts every folder's size in the list at once and sorts by it, then the disk usage map draws all 69 GB as blocks sized by the space they take, and the pointer rests on System32's"></a></td>
+<td width="50%"><a href="https://github.com/shadijhade/glint#folders-and-their-sizes"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/sizes.gif" alt="A studio's archive of past projects: Folder sizes puts every folder's size in the list at once, then the disk usage map draws all 437 GB as blocks sized by the space they take"></a></td>
 </tr>
 <tr>
 <td align="center">Names turn up as you type, Enter looks inside the files</td>
