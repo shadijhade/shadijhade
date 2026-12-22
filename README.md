@@ -20,7 +20,7 @@ Before that, four years at **[ITG](https://www.itgsolutions.com/en/)** on **[Noo
 
 ## Glint
 
-<a href="https://github.com/shadijhade/glint"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/demo.gif" alt="Glint at work: into a folder of photos, from the list to tiles as the wheel turns, Quick Look on Space, and two panes from Ctrl+K" width="100%"></a>
+<a href="https://github.com/shadijhade/glint"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/demo-still.webp"><source type="image/avif" srcset="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/demo.avif"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/demo-still.webp" alt="Glint over a mountain lake, from sunrise to the northern lights: a folder of photos opens and its tiles grow with the wheel, an archive shows the size of every folder and then a map of them, a search finds files as it is typed, Quick Look shows them on Space, and two more folders join the first in one tab" width="100%"></picture></a>
 
 **[Glint](https://github.com/shadijhade/glint) is the file explorer for Windows that doesn't make you wait.** Pure Rust on GPUI, with a small service that reads each drive's NTFS Master File Table and follows the change journal. Free and open source, in the [Microsoft Store](https://apps.microsoft.com/detail/9NQLRJ3HF1C9), winget and Scoop.
 
@@ -30,20 +30,20 @@ Before that, four years at **[ITG](https://www.itgsolutions.com/en/)** on **[Noo
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/shadijhade/glint#search"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/search.gif" alt="A word typed in the search box: the files with it in their names and in their comments come up as it is typed, and Enter adds the files with it inside them"></a></td>
-<td width="50%"><a href="https://github.com/shadijhade/glint#folders-and-their-sizes"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/sizes.gif" alt="A studio's archive of past projects: Folder sizes puts every folder's size in the list at once, then the disk usage map draws all 437 GB as blocks sized by the space they take"></a></td>
+<td width="50%"><a href="https://github.com/shadijhade/glint#search"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/search-still.webp"><source type="image/avif" srcset="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/search.avif"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/search-still.webp" alt="A word typed in the search box: the files with it in their names come up as it is typed, and Enter adds the files with it inside them"></picture></a></td>
+<td width="50%"><a href="https://github.com/shadijhade/glint#folders-and-their-sizes"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/sizes-still.webp"><source type="image/avif" srcset="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/sizes.avif"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/sizes-still.webp" alt="A studio's archive of past projects: every folder's size is in the list as it opens, a press on Size puts the biggest first, then the disk usage map draws all 437 GB as blocks sized by the space they take"></picture></a></td>
 </tr>
 <tr>
 <td align="center">Names turn up as you type, Enter looks inside the files</td>
 <td align="center">The size of every folder, then a map of what fills it</td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/shadijhade/glint#labels-tags-and-comments"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/marks.gif" alt="A song gets a label with Alt+5, a tag with Alt+T and a comment with Alt+N, then label:final finds the two files labeled Final"></a></td>
-<td width="50%"><a href="https://github.com/shadijhade/glint#whats-new"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/languages.gif" alt="The same folder in English, Chinese, German and Arabic, the Arabic window mirrored from right to left"></a></td>
+<td width="50%"><a href="https://github.com/shadijhade/glint#labels-tags-and-comments"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/marks-clip-still.webp"><source type="image/avif" srcset="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/marks-clip.avif"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/marks-clip-still.webp" alt="A song gets a label with Alt+5, a tag with Alt+T and a comment with Alt+N, then label:final finds the two files labeled Final"></picture></a></td>
+<td width="50%"><a href="https://github.com/shadijhade/glint#whats-new"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/languages-still.webp"><source type="image/avif" srcset="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/languages.avif"><img src="https://raw.githubusercontent.com/shadijhade/glint/master/screenshots/languages-still.webp" alt="The same folder in eight windows that turn past, one for each language: English, Turkish, German, Arabic, Russian, Spanish, Polish and Chinese, the Arabic one mirrored from right to left"></picture></a></td>
 </tr>
 <tr>
 <td align="center">Labels, tags and comments kept in the file itself</td>
-<td align="center">In English, Chinese, German and Arabic</td>
+<td align="center">In eight languages, Arabic from right to left</td>
 </tr>
 </table>
 
